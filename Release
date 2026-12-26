@@ -1,0 +1,16 @@
+Date: Sat, 26 Dec 2026 21:42:13 +0000
+Description: CydOS updates
+Label: CydOS
+Origin: CydOS
+MD5Sum:
+ e12b6648a85e13af125fc2ece123e6c0              784 Packages
+ 92647fa316f3ebee0caae101934a0c82              556 Packages.gz
+SHA1:
+ 5e715402a995bf1a56fc9236e186abbb002bce34              784 Packages
+ 250bcd0b6da5ecc201b766bd524c5f6c47bac3e0              556 Packages.gz
+SHA256:
+ 50865c44918902be1b1faa4c56dc2e7fa517ab8c7ca46064eb09a00195b7db77              784 Packages
+ ba47d86f1dffeeb2fd332f4dcb1f78b347a049eed807ec1f366aaa1db42474a8              556 Packages.gz
+SHA512:
+ 3fd3ff98ba6166a64b59c21a28a5203ecef241a889fa96b20565e63a833ef146b3fdc0776ee62914d40ac9a81d8962dd9cb07fe05f6e0b3ffd7f9925f02644bb              784 Packages
+ 3a30d2d821937c6d2bf580e0ebcdde03d4d004b133fbe3669be79301413bbad76a4b7b7ea28b7abe1face4f78f256964c0ee91a330ada580b642dbf0b5d7b864              556 Packages.gz
