@@ -1,19 +1,19 @@
-Package: cydos
+Package: hackpad
 Architecture: all
-Version: 2026.12.26.2142
+Version: 2026.12.27.2212
 Priority: required
 Protected: yes
 Section: admin
-Maintainer: CydOS <cydos@localhost>
+Maintainer: hackpadOS <hackpad@localhost>
 Installed-Size: 2020
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, dconf-cli, libglib2.0-bin, pkexec, rsync, e2fsprogs, fdisk, util-linux
-Filename: ./cydos_2026.12.26.2142_all.deb
-Size: 598820
-MD5sum: b138c036fe5e39d0ea97310739a16cea
-SHA1: 91912aa6928aa5d6b9ffc23036f023c95fc01c1c
-SHA256: 42dbe41e931da1bdab3061c752dbff906be3d6bf4c76b430bc34f77163790566
-SHA512: 07f59378c97d3bc812d28724bbf8aea29a98032281b2fc057cfdd5f80b80d9c5061977dcd52fc9c3c6ef693e8874da08ed930a1749814c70836b4da3eaa07e73
-Description: the programs, settings and drivers of CydOS itself
+Filename: ./hackpad_2026.12.27.2212_all.deb
+Size: 598768
+MD5sum: b85707c49c8c983225af3dbdfbbf55e9
+SHA1: f5d88c6a35f33d24da8951645ad4ff8a17ff0da6
+SHA256: 33423f1274f0bf9f077ffa96f5b693802e0da0aa0358e128b0dedef55366c467
+SHA512: daba8f73d14a2f5ac9f718f531fc6e1203876ae28d6e4f079f646510a9b26ece952f9d1cde5a14aefa344da4d0f46e667a98d82587f797b8be775706eb6bf1b2
+Description: the programs, settings and drivers of hackpadOS itself
  First setup, radio, NFC,
  GPS, ESP32, the CYD screen and the SSD.
 

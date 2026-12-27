@@ -1,16 +1,16 @@
-Date: Sat, 26 Dec 2026 21:42:13 +0000
-Description: CydOS updates
-Label: CydOS
-Origin: CydOS
+Date: Sun, 27 Dec 2026 22:23:39 +0000
+Description: hackpadOS updates
+Label: hackpadOS
+Origin: hackpadOS
 MD5Sum:
- e12b6648a85e13af125fc2ece123e6c0              784 Packages
- 92647fa316f3ebee0caae101934a0c82              556 Packages.gz
+ f4f86478274e53a5386c50453f545baf              798 Packages
+ b1eae20d7791380d1968570cb1d56d5b              558 Packages.gz
 SHA1:
- 5e715402a995bf1a56fc9236e186abbb002bce34              784 Packages
- 250bcd0b6da5ecc201b766bd524c5f6c47bac3e0              556 Packages.gz
+ 4eac05880b77534f4b9e2a2ea8d34519c2fd1a8a              798 Packages
+ 2accfb32ea33f1f7d342b30dea8d0c8cce65c41e              558 Packages.gz
 SHA256:
- 50865c44918902be1b1faa4c56dc2e7fa517ab8c7ca46064eb09a00195b7db77              784 Packages
- ba47d86f1dffeeb2fd332f4dcb1f78b347a049eed807ec1f366aaa1db42474a8              556 Packages.gz
+ 4f0eb1a627662438f7137b6a5d7b62c8a73985c8bd865ee7477f6687a61b6709              798 Packages
+ da76fafcc72399faaee019a61c37b0569ab93f9bfef1f7a9af9ffb4b493208c1              558 Packages.gz
 SHA512:
- 3fd3ff98ba6166a64b59c21a28a5203ecef241a889fa96b20565e63a833ef146b3fdc0776ee62914d40ac9a81d8962dd9cb07fe05f6e0b3ffd7f9925f02644bb              784 Packages
- 3a30d2d821937c6d2bf580e0ebcdde03d4d004b133fbe3669be79301413bbad76a4b7b7ea28b7abe1face4f78f256964c0ee91a330ada580b642dbf0b5d7b864              556 Packages.gz
+ 1b2f394e4824bf81e23c1cb33e2b50c88173252036b4822dd25b9667482549d30abcf87673fd38b1339b010de066e04d12bd3c252d897fdf5736143d55e2acfd              798 Packages
+ c66c38f06a5c8fd4fe783d3a60b665363195e83d6ccdc27d879a84c26b567e0960db51ea1e6dacfaffad51257523e53a258857dabbdbb5f33d58478b193c5fbc              558 Packages.gz
