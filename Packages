@@ -17,3 +17,22 @@ Description: the programs, settings and drivers of hackpadOS itself
  First setup, radio, NFC,
  GPS, ESP32, the CYD screen and the SSD.
 
+Package: hackpad
+Architecture: all
+Version: 2026.12.29.1342
+Priority: required
+Protected: yes
+Section: admin
+Maintainer: hackpadOS <hackpad@localhost>
+Installed-Size: 2052
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, dconf-cli, libglib2.0-bin, pkexec, rsync, e2fsprogs, dosfstools, fdisk, util-linux
+Filename: ./hackpad_2026.12.29.1342_all.deb
+Size: 602492
+MD5sum: b3d8421f1158e9326379be09f9cef259
+SHA1: fd2c323dcd1bf8493480697e4b7bac7013209109
+SHA256: c9c2a0264e99ddc98df4500f77ab563c518c94705647df74d9824c7519edff67
+SHA512: c6671e775a66e96a29e24403cc54b5dc2e8d884bd1e7e72f854672b0c74c140f0ad4d9b00db362e7d3519d5479e4648cd8d89ebc0d7a0620c6c8d1efa8ed05e4
+Description: the programs, settings and drivers of hackpadOS itself
+ First setup, radio, NFC,
+ GPS, ESP32, the CYD screen and the SSD.
+

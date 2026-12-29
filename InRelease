@@ -1,26 +1,26 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Sun, 27 Dec 2026 22:23:39 +0000
+Date: Tue, 29 Dec 2026 20:33:54 +0000
 Description: hackpadOS updates
 Label: hackpadOS
 Origin: hackpadOS
 MD5Sum:
- f4f86478274e53a5386c50453f545baf              798 Packages
- b1eae20d7791380d1968570cb1d56d5b              558 Packages.gz
+ 17d7de9dd6e6ae8fe631225882a4c7b7             1608 Packages
+ e18658f268598520c29001fb3460c4d6              769 Packages.gz
 SHA1:
- 4eac05880b77534f4b9e2a2ea8d34519c2fd1a8a              798 Packages
- 2accfb32ea33f1f7d342b30dea8d0c8cce65c41e              558 Packages.gz
+ 597062da7f41a223c92c817c88a35d6265633024             1608 Packages
+ fc916354f8dfc69973f3fed8341e28479f2a173f              769 Packages.gz
 SHA256:
- 4f0eb1a627662438f7137b6a5d7b62c8a73985c8bd865ee7477f6687a61b6709              798 Packages
- da76fafcc72399faaee019a61c37b0569ab93f9bfef1f7a9af9ffb4b493208c1              558 Packages.gz
+ 5055f45968f4909e165f588cb817247fe47548ce5359c53118a83aa9feb1a1f5             1608 Packages
+ 51e6696439cd03ddbd6d3bf4f9d7d3c36a4a9d0cbe137820a533e4010d0b12fb              769 Packages.gz
 SHA512:
- 1b2f394e4824bf81e23c1cb33e2b50c88173252036b4822dd25b9667482549d30abcf87673fd38b1339b010de066e04d12bd3c252d897fdf5736143d55e2acfd              798 Packages
- c66c38f06a5c8fd4fe783d3a60b665363195e83d6ccdc27d879a84c26b567e0960db51ea1e6dacfaffad51257523e53a258857dabbdbb5f33d58478b193c5fbc              558 Packages.gz
+ 47cba2e8ebcaaa38d802b29692542ee7a1c430248b5b73b4128f8a03089abb846f2cfea38451e80e8a7b2b33193b9a9447e4ecdf925eff0c5be9531b1d0ada7a             1608 Packages
+ b6ac0491c420900ecb8839458b11b4c1c3bb49283d0c915b3a405af7c66c4aff8f8a25a49114b4fae9c444730bd71b7f079dfc7dee81cbf605a8da74b964b829              769 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQVLtUuZVJrbRi9jkrsO2GO89vVMgUCazGP6wAKCRDsO2GO89vV
-MhbgAP4+251koSo6yEEhNhWPNHykbMT51b1qhX9PURTZOTAJTgD8DoHsM/upLXbG
-biBGEv42HZtAXSm6/x9SgaP9sXrPgAI=
-=29dY
+iHUEARYKAB0WIQQVLtUuZVJrbRi9jkrsO2GO89vVMgUCazQZMgAKCRDsO2GO89vV
+Mji3AP0UGK0o9O2e50xWDFuh+FbY5Wfxfy+V9lcA/8EsKovF6gD/U7NCPUGWojhR
+rVH/BtpORibfib8BwTPcT9fFod9M6Ak=
+=Fn1T
 -----END PGP SIGNATURE-----
